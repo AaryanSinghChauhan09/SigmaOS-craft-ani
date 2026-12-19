@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-ani-maintenance
-description: Maintain SigmaOS-craft-ani (system): Craft 2D/3D animation studio for SigmaOS
+description: "Maintain SigmaOS-craft-ani (system): Craft 2D/3D animation studio for SigmaOS"
 ---
 
 # SigmaOS-craft-ani Maintenance & Parity Skill
