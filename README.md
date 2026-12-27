@@ -1,7 +1,7 @@
 # SigmaOS-craft-ani
 
 - **Description:** Craft 2D/3D animation studio for SigmaOS
-- **Language:** Rust · **Maturity:** Consolidated
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~177 non-empty LOC
 - **Tests:** inline/unit tests detected
 
